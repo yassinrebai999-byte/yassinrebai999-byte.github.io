@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yassin Portfolio</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #141e30, #243b55);
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    margin-top: 80px;
+    font-size: 42px;
+    animation: fadeDown 1.5s ease;
+}
+
+p {
+    font-size: 18px;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    background: #ff9800;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 20px;
+}
+
+button:hover {
+    transform: scale(1.1);
+    background: #e68900;
+}
+
+.card {
+    background: white;
+    color: black;
+    width: 320px;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+    animation: fadeUp 2s ease;
+}
+
+.card img {
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+footer {
+    margin-top: 60px;
+    padding: 20px;
+    background: rgba(0,0,0,0.3);
+}
+
+@keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+</style>.section {
+    margin: 60px auto;
+    width: 80%;
+    max-width: 600px;
+    background: rgba(255,255,255,0.1);
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+}
+</head>
+
+<body>
+
+<h1>🔥 مرحبا بيكم في موقعي</h1>
+<p>أنا ياسين و هذا أول Portfolio ليا 😎</p>
+
+<div class="card">
+    <img src="https://i.imgur.com/6VBx3io.png" width="110">
+    <h2>Yassin Rebai</h2>
+    <p>Beginner Web Developer 🚀</p>
+    <p>نحب نولي نخدم من الانترنت و نعمل فلوس 💰</p>
+    <button onclick="showMessage()">إضغط هنا</button>
+</div>
+
+<footer>
+    © 2026 Yassin Rebai | All Rights Reserved
+</footer>
+<section class="section">
+    <h2>💻 Skills</h2>
+    <p>HTML</p>
+    <p>CSS</p>
+    <p>JavaScript (Beginner)</p>
+</section>
+
+<section class="section">
+    <h2>📩 Contact Me</h2>
+    <p>Email: yassin@example.com</p>
+    <p>Available for freelance work 🚀</p>
+</section>
+<script>
+function showMessage() {
+    alert("🔥 ياسين ولى Web Developer رسمي!");
+}
+</script>
+
+</body>
+</html>
